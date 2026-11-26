@@ -39,13 +39,13 @@
   ],
   "author": "Dharmendra Singh",
   "license": "MIT",
-  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video#readme",
+  "homepage": "https://github.com/dsnarwariya0102/turbo-video#readme",
   "bugs": {
-    "url": "https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video/issues"
+    "url": "https://github.com/dsnarwariya0102/turbo-video/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video.git"
+    "url": "git+https://github.com/dsnarwariya0102/turbo-video.git"
   },
   "publishConfig": {
     "access": "public"

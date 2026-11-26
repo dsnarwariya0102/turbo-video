@@ -1,0 +1,9 @@
+node_modules/
+android/build/
+android/.gradle/
+ios/build/
+.DS_Store
+*.log
+coverage/
+lib/
+dist/

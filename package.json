@@ -1,0 +1,65 @@
+{
+  "name": "react-native-turbo-video",
+  "version": "2.0.0",
+  "description": "Customizable React Native video player with TurboModule, disk cache, exact seek, PiP, offline downloads, playlist, AirPlay, and low-bandwidth playback.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "react-native": "src/index.ts",
+  "files": [
+    "src",
+    "android",
+    "ios",
+    "react-native-turbo-video.podspec",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "prepare-publish": "npm pack --dry-run"
+  },
+  "keywords": [
+    "react-native",
+    "react-native-video",
+    "video",
+    "player",
+    "turbomodule",
+    "fabric",
+    "exoplayer",
+    "avplayer",
+    "pip",
+    "picture-in-picture",
+    "cache",
+    "offline",
+    "download",
+    "playlist",
+    "airplay",
+    "hls",
+    "dash",
+    "seekbar",
+    "thumbnail"
+  ],
+  "author": "Dharmendra Singh",
+  "license": "MIT",
+  "homepage": "https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video#readme",
+  "bugs": {
+    "url": "https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_GITHUB_USERNAME/react-native-turbo-video.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-native": ">=0.73.0"
+  },
+  "codegenConfig": {
+    "name": "RNTurboVideoSpec",
+    "type": "modules",
+    "jsSrcsDir": "src/specs",
+    "android": {
+      "javaPackageName": "com.turbovideo"
+    }
+  }
+}
